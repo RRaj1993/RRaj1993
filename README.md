@@ -2,8 +2,9 @@
  
 **SDET | Senior QA Engineer | Test Automation | CI/CD | AI & GenAI Integration**
  
-📧 rohitrajsinghui@gmail.com &nbsp;|&nbsp; 📞 +91 7349595488 &nbsp;|&nbsp; 📍 Bangalore, India &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/rohit-raj-a6510a80/)
- 
+📧 rohitrajsinghui@gmail.com &nbsp;|&nbsp; 📞 +91 7349595488 &nbsp;|&nbsp; 📍 Bangalore, India &nbsp;|&nbsp; 🔗 [LinkedIn](https://www.linkedin.com/in/rohit-raj-a6510a80/)  🔗 [Portfolio](https://rraj1993.github.io/)
+
+
 ---
  
 ## 🧑‍💻 About Me
